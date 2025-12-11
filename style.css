@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 body {
-    font-family:'Segoe UI',  Trebucet MS, sans-serif ;
+    font-family:'Segoe UI',  'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
     background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('/Images/Tree.jpg');
     background-size: cover;
     background-repeat: no-repeat;
@@ -13,52 +13,88 @@ body {
     
 }
 .container {
-    padding :20px
+    padding :20px;
+    margin: 0 auto;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+
 }
 header {
     display: flex;
     align-items: center;
     justify-content: space-between;
 } 
-.logo {
-    display: flex;
-    align-items: center;
-}  
-.logo img {
-    width: 40px;
-    height: 40px;
-    margin-right: 10px;
-}
 .logo h1 {
-    color: orangered;
-}
-.img {
     display: flex;
     align-items: center;
-    justify-content: flex-end;
+    justify-content: space-between;
+    position: relative;
+    z-index: 100;
+    padding: 10px 0;
+    color: orangered;
+}  
+
+.navbar {
+    display:none;
+    gap: 2rem ;
 }
-nav a {
+.navbar a {
     color: white;
     text-decoration: none;
-    margin: 1px;
     font-size: 14px;
-} 
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+    text-transform: uppercase;
+    position: relative;
+}
+
+.search-box {
+    display: flex;
+    overflow: hidden;
+    border-radius: 6px;
+    border: 1px solid orangered;
+
+}
+
 .search-box input {
     padding: 5px;
-    border: 1px solid orangered;
-    background: none;
+    border: none;
+    background: transparent;
     color: white;
+    outline: none;
+    width: 200px;
 }
 .search-box button {
     background: orangered;
     color: white;
     border: none;
     padding: 5px 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.desktop-search {
+    display: flex;
+}
+.mobile-search {
+    margin: 20px;
+}
+.mobile-search .search-box input {
+    width: 100%;
 }
 main {
-    display:flex;
-    justify-content: space-between;
-    margin-top: 50px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2rem;
+
 }
 .text-box {
     width: 50%;
